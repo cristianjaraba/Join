@@ -5,12 +5,12 @@ A Kanban task manager built with **Angular and Supabase** as a team project at t
 **🔗 Live demo:** under construction &nbsp;·&nbsp; use **Guest login** to try it without an account
 
 <p align="center">
-  <img src="public/screenshots/board.jpg" alt="Join Kanban board" width="85%" />
+  <img src="public/screenshots/board.png" alt="Join Kanban board" width="85%" />
 </p>
 <p align="center">
-  <img src="public/screenshots/summary.jpg" alt="Join summary page" width="42%" />
+  <img src="public/screenshots/summary.png" alt="Join summary page" width="42%" />
   &nbsp;
-  <img src="public/screenshots/add-task.jpg" alt="Join add task form" width="42%" />
+  <img src="public/screenshots/add-task.png" alt="Join add task form" width="42%" />
 </p>
 
 ## ✨ Features
