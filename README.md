@@ -1,46 +1,53 @@
-# Join
- 
-Join is a Kanban-based task manager built with Angular and Supabase. Tasks can be created, assigned to contacts, prioritized and moved across the board via drag and drop.
- 
-## Features
- 
-- **Login & Sign up** – user accounts via Supabase Auth, plus a guest login
-- **Summary** – overview of all tasks per status, urgent tasks and the next deadline, with a personal greeting
-- **Board** – Kanban board with the columns *To do*, *In progress*, *Await feedback* and *Done*, drag and drop (Angular CDK) and task search
-- **Add Task** – create tasks with title, description, due date, priority (low / medium / urgent), category (User Story / Technical Task), assigned contacts and subtasks
-- **Task details** – view, edit and delete tasks in a dialog
-- **Contacts** – create, edit and delete contacts with colored initial avatars
-- **Light / Dark theme** – the selected theme is saved in the browser
-- **Responsive design** for desktop and mobile
-- Help, Legal Notice and Privacy Policy pages
- 
-## Tech Stack
- 
-- [Angular](https://angular.dev/) 22 (standalone components, signals)
-- [Angular CDK](https://material.angular.dev/cdk/drag-drop/overview) for drag and drop
-- [Supabase](https://supabase.com/) (Auth + PostgreSQL, tables `task` and `contacts`)
-- TypeScript, SCSS
-- Prettier
- 
-## Getting Started
- 
-### Requirements
- 
-- Node.js and npm
-- Angular CLI (`npm install -g @angular/cli`)
- 
-### Installation
- 
+# 📋 Join
+
+A Kanban task manager built with **Angular and Supabase** as a team project at the [Developer Akademie](https://developerakademie.com/). Create tasks, assign them to contacts, set priorities and move them across the board with drag and drop.
+
+**🔗 Live demo:** under construction &nbsp;·&nbsp; use **Guest login** to try it without an account
+
+<p align="center">
+  <img src="public/screenshots/board.jpg" alt="Join Kanban board" width="85%" />
+</p>
+<p align="center">
+  <img src="public/screenshots/summary.jpg" alt="Join summary page" width="42%" />
+  &nbsp;
+  <img src="public/screenshots/add-task.jpg" alt="Join add task form" width="42%" />
+</p>
+
+## ✨ Features
+
+- **Board:** Kanban columns *To do*, *In progress*, *Await feedback* and *Done* with drag and drop (Angular CDK) and task search
+- **Add Task:** title, description, due date, priority, category, assigned contacts and subtasks – with form validation
+- **Summary:** task counts per status, urgent tasks, next deadline and a personal greeting
+- **Contacts:** create, edit and delete contacts with colored initial avatars
+- **Accounts:** sign up and login with Supabase Auth, plus guest login
+- **Light / dark theme** and responsive design for desktop and mobile
+
+## 🙋‍♂️ My part in the team
+
+- **Add Task** page and dialog: form logic, validation, subtasks, category dropdown, minimum due date and success toast
+- **Contacts:** add and edit contact dialogs
+- **Summary:** logic for the task overview and the personalized greeting
+- **Responsive navigation:** reworked nav bar and header for mobile
+
+## 🛠 Tech stack
+
+| Area | Used |
+|---|---|
+| Frontend | Angular 22 (standalone components, signals), TypeScript, SCSS |
+| Drag & drop | Angular CDK |
+| Backend | Supabase (Auth + PostgreSQL) |
+| Workflow | Git & GitHub (feature branches, pull requests), Prettier |
+
+## 🚀 Run locally
+
 ```bash
 git clone https://github.com/ChristianScherlipp/Join.git
 cd Join
 npm install
 ```
- 
-### Supabase configuration
- 
-The Supabase connection is set in `src/enviroments/enviroments.ts`:
- 
+
+Add your Supabase credentials in `src/enviroments/enviroments.ts`:
+
 ```ts
 export const environment = {
   production: false,
@@ -48,51 +55,9 @@ export const environment = {
   supabaseKey: 'YOUR_SUPABASE_PUBLISHABLE_KEY'
 };
 ```
- 
-### Development server
- 
-```bash
-ng serve
-```
- 
-Open `http://localhost:4200/` in the browser. The app redirects to the login page.
- 
-### Build
- 
-```bash
-ng build
-```
- 
-The build output is stored in `dist/join/`.
- 
-## Project Structure
- 
-```
-src/
-├── app/
-│   ├── components/
-│   │   ├── content-add-task/   # Add task page and dialog
-│   │   ├── content-board/      # Kanban board and task cards
-│   │   ├── content-contacts/   # Contact list, details, add/edit dialogs
-│   │   ├── content-login/      # Login and sign up
-│   │   ├── content-summary/    # Summary page
-│   │   ├── content-tasks/      # Task detail and edit dialogs
-│   │   ├── content-help/ content-legal/ content-privacy/
-│   │   ├── elements/           # Reusable UI elements (buttons, dropdowns, subtasks, ...)
-│   │   ├── header/
-│   │   └── nav-bar/
-│   ├── interfaces/             # Task and user interfaces
-│   ├── services/               # Supabase, tasks, contacts, auth guard, theme
-│   └── app.routes.ts
-├── enviroments/                # Supabase configuration
-public/
-├── assets/                     # Icons, favicons, fonts
-└── styles/                     # SCSS variables, mixins, theme
-```
- 
-## Team
- 
-- Anastasiia Preuß
-- Christian Scherlipp
-- Cristian Jaraba
-- Kevin Pomian
+
+Then start the dev server with `ng serve` and open http://localhost:4200/.
+
+## 👥 Team
+
+Anastasiia Preuß · [Christian Scherlipp](https://github.com/ChristianScherlipp) · **Cristian Jaraba** · [Kevin Pomian](https://github.com/Kevinpomian-ops)
